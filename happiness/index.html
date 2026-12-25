@@ -22,7 +22,7 @@ surprises.forEach((s,i)=>{const b=document.createElement('button');b.className='
 function closeModal(){modal.classList.remove('open')}document.getElementById('close').onclick=closeModal;document.getElementById('lovely').onclick=closeModal;modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
 
 </script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <script type="module">
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
